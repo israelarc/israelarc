@@ -56,7 +56,7 @@
 - 🏍️ Riding my **Triumph Speed 400** — cheap thrills!  
 - 👾 Favorite all-time games: **All the Halo franchise**, **Elder Scrolls Online**, **All the Zelda franchise**, **Perfect Dark (N64)**  
 - 🎮 Currently playing: **PUBG**, **Diablo 4**, **Halo Infinite**, **Path of Exile**  
-- 🔮 Excited for: **Battlefield 6**  
+- 🔮 Excited for: **GTA VI**  
 
 ---
 
