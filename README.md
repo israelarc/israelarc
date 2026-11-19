@@ -6,8 +6,8 @@
 ---
 
 ## 🚀 About Me
-- 📊 **Data analyst** with 5+ years of experience on Worforce Management, Healthcare, Tech and Digital Media industries.  
-- 🎓 Finishing my **Bachelor of Data Science Engineering** (97% completed, GPA 9.85).  
+- 📊 **Data analyst** with 8+ years of experience on Worforce Management, Healthcare, Tech and Digital Media industries.  
+- 🎓 **Bachelor of Data Science Engineering** (Universidad del Valle de México, GPA 9.85).  
 - 🌎 Languages: **Spanish (Native)** | **English (C1/C2 - Second Language)**  
 - 🤖 Passionate about **data science, cloud computing, and automation**, with a geek side for gaming, cars & motorcycles.  
 - 📚 Currently learning **JavaScript** and **PHP** to expand my developer toolkit.  
