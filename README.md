@@ -3,10 +3,11 @@
 <p align="center">
   <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcjFmbm56NjBiZ2EwMjQ0MnRxNmhxd2JucWNiOHJpZjl5ZDlyMjJsciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" alt="Master Chief Avatar" width="320">
 </p>
+
 ---
 
 ## 🚀 About Me
-- 📊 **Data analyst** with 8+ years of experience on Worforce Management, Healthcare, Tech and Digital Media industries.  
+- 📊 **Data analyst** with 8+ years of experience on Worfkorce Management, Healthcare, Tech and Digital Media industries.  
 - 🎓 **Bachelor of Data Science Engineering** (Universidad del Valle de México, GPA 9.85).  
 - 🌎 Languages: **Spanish (Native)** | **English (C1/C2 - Second Language)**  
 - 🤖 Passionate about **data science, cloud computing, and automation**, with a geek side for gaming, cars & motorcycles.  
@@ -46,9 +47,11 @@
 ---
 
 ## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=israelarc&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=israelarc&layout=compact&theme=radical)  
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=israelarc&theme=radical)
+<p align="center">
+  <img src="./assets/github-stats/stats.svg" alt="GitHub stats: commits, pull requests, issues, stars and repositories" width="410">
+  <img src="./assets/github-stats/languages.svg" alt="Most used languages" width="410">
+  <img src="./assets/github-stats/streak.svg" alt="Contribution streak" width="410">
+</p>
 
 ---
 
