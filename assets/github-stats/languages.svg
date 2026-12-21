@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="195" viewBox="0 0 410 195" role="img" aria-labelledby="title desc">
+<title id="title">Most Used Languages</title>
+<desc id="desc">Jupyter Notebook 100.0%</desc>
+<style>
+text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+.title { font-size: 17px; font-weight: 600; fill: #fe428e; }
+.value { font-size: 24px; font-weight: 700; fill: #f8d847; }
+.label { font-size: 12px; fill: #a9fef7; }
+.muted { font-size: 11px; fill: #8f9bb3; }
+</style>
+<rect x="0.5" y="0.5" width="409" height="194" rx="8" fill="#141321" stroke="#2d2a45"/>
+<text x="24" y="35" class="title" text-anchor="start">Most Used Languages</text>
+<clipPath id="bar"><rect x="24" y="54" width="362" height="10" rx="5"/></clipPath>
+<g clip-path="url(#bar)">
+<rect x="24.00" y="54" width="362.00" height="10" fill="#DA5B0B"/>
+</g>
+<circle cx="29" cy="92" r="5" fill="#DA5B0B"/>
+<text x="42" y="96" class="label" text-anchor="start">Jupyter Notebook</text>
+<text x="196" y="96" class="muted" text-anchor="end">100.0%</text>
+</svg>

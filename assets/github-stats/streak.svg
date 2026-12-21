@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="195" viewBox="0 0 410 195" role="img" aria-labelledby="title desc">
+<title id="title">Contribution Streak</title>
+<desc id="desc">92 contributions; current streak 1 day; longest streak 7 days</desc>
+<style>
+text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+.title { font-size: 17px; font-weight: 600; fill: #fe428e; }
+.value { font-size: 24px; font-weight: 700; fill: #f8d847; }
+.label { font-size: 12px; fill: #a9fef7; }
+.muted { font-size: 11px; fill: #8f9bb3; }
+</style>
+<rect x="0.5" y="0.5" width="409" height="194" rx="8" fill="#141321" stroke="#2d2a45"/>
+<text x="24" y="35" class="title" text-anchor="start">Contribution Streak</text>
+<circle cx="205" cy="88" r="28" fill="none" stroke="#fe428e" stroke-width="4"/>
+<path d="M139.5 62V164M270.5 62V164" stroke="#2d2a45"/>
+<text x="74" y="96" class="value" text-anchor="middle">92</text>
+<text x="74" y="138" class="label" text-anchor="middle">Contributions</text>
+<text x="74" y="156" class="muted" text-anchor="middle">Since 2025</text>
+<text x="205" y="96" class="value" text-anchor="middle">1</text>
+<text x="205" y="138" class="label" text-anchor="middle">Current streak</text>
+<text x="205" y="156" class="muted" text-anchor="middle">Dec 20, 2026</text>
+<text x="336" y="96" class="value" text-anchor="middle">7</text>
+<text x="336" y="138" class="label" text-anchor="middle">Longest streak</text>
+<text x="336" y="156" class="muted" text-anchor="middle">Nov 14 –</text>
+<text x="336" y="171" class="muted" text-anchor="middle">Nov 20, 2026</text>
+</svg>
